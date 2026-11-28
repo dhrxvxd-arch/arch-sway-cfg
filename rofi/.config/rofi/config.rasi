@@ -14,20 +14,20 @@ configuration {
 }
 
 * {
-    background:             #090909;
+    background:             #000000;
     foreground:             #9b8d7f;
     border-color:            #9b8d7f;
     separatorcolor:          #9b8d7f;
     spacing:                 3;
 
     normal-foreground:       #9b8d7f;
-    normal-background:      #090909;
+    normal-background:      #000000;
 
     active-foreground:       #9b8d7f;
     active-background:      #151515;
 
     urgent-foreground:       #83a598;
-    urgent-background:      #090909;
+    urgent-background:      #000000;
 
     selected-normal-foreground: #9b8d7f;
     selected-normal-background: #202020;
@@ -35,7 +35,7 @@ configuration {
     selected-active-foreground: #9b8d7f;
     selected-active-background: #252525;
 
-    selected-urgent-foreground: #090909;
+    selected-urgent-foreground: #000000;
     selected-urgent-background: #83a598;
 
     alternate-normal-foreground: #9b8d7f;
@@ -49,7 +49,7 @@ configuration {
 }
 
 window {
-    background-color: #090909;
+    background-color: #000000;
     border:           1px;
     border-color:     #9b8d7f;
     border-radius:    0px;
@@ -89,12 +89,12 @@ element {
 }
 
 element normal.normal {
-    background-color: #090909;
+    background-color: #000000;
     text-color:       #9b8d7f;
 }
 
 element normal.urgent {
-    background-color: #090909;
+    background-color: #000000;
     text-color:       #83a598;
 }
 
@@ -110,7 +110,7 @@ element selected.normal {
 
 element selected.urgent {
     background-color: #83a598;
-    text-color:       #090909;
+    text-color:       #000000;
 }
 
 element selected.active {
