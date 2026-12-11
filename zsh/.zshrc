@@ -5,9 +5,15 @@ ZINIT_HOME="${XDG_DATA_HOME:-${HOME}/.local/share}/zinit/zinit.git"
 
 source "${ZINIT_HOME}/zinit.zsh"
 
-zinit load zdharma-continuum/history-search-multi-word
-zinit light zsh-users/zsh-autosuggestions
-zinit light zsh-users/zsh-syntax-highlighting
+alias -g n='nvim'
+
+alias ls='eza --icons=always --color=always --git'
+alias ll='eza -lah --icons=always --git'
+
+alias ts='$HOME/.local/bin/tmux-sessionizer'
+
+eval "$(zoxide init zsh)"
+alias cd='z'
 
 setopt PROMPT_SUBST
 setopt HIST_IGNORE_DUPS
@@ -18,16 +24,6 @@ HISTFILE="${XDG_STATE_HOME:-$HOME/.local/state}/zsh/history"
 mkdir -p "${HISTFILE:h}"
 HISTSIZE=10000
 SAVEHIST=10000
-
-alias -g n='nvim'
-
-alias ls='eza --icons=always --color=always --git'
-alias ll='eza -lah --icons=always --git'
-
-alias ts='$HOME/.local/bin/tmux-sessionizer'
-
-eval "$(zoxide init zsh)"
-alias cd='z'
 
 export PATH="$PATH:$(go env GOPATH)/bin:$HOME/.local/bin"
 
@@ -62,3 +58,8 @@ zle-line-finish() {
 
 zle -N zle-line-init
 zle -N zle-line-finish
+
+zinit load zdharma-continuum/history-search-multi-word
+zinit light zsh-users/zsh-autosuggestions
+zinit light zsh-users/zsh-syntax-highlighting
+

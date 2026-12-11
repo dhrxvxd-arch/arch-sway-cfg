@@ -10,6 +10,8 @@ settings:
     https://chatgpt.com: access-paste
     https://github.com: access-paste
     https://www.google.com: access-paste
+  content.media.audio_capture:
+    https://chatgpt.com: true
   content.mouse_lock:
     https://game.play-cs.com: true
   content.notifications.enabled:
